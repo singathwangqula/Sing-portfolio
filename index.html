@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Singathwa Ngqula | Portfolio & Career</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; line-height: 1.6; background: #ffe4e1; color: #333; scroll-behavior: smooth; }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* Navigation */
+    nav { position: fixed; width: 100%; top: 0; left: 0; background: rgba(255,182,193,0.95); padding: 1rem 0; display: flex; justify-content: center; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    nav a { color: #b22222; margin: 0 1.5rem; font-weight: 600; transition: 0.3s; }
+    nav a:hover { color: #a34a24; }
+
+    /* Header/Hero */
+    header { height: 100vh; background: linear-gradient(to right, #ffb6c1, #ffe4e1); display: flex; justify-content: center; align-items: center; flex-direction: column; text-align: center; padding: 0 1rem; }
+    header h1 { font-family: 'Montserrat', sans-serif; font-size: 3rem; margin-bottom: 0.5rem; color: #b22222; }
+    header span.tagline { font-size: 1.2rem; color: #b22222; font-style: italic; display: block; margin-bottom: 1rem; }
+    header p { font-size: 1.3rem; margin-bottom: 1.5rem; color: #a34a24; max-width: 700px; }
+    header a { padding: 0.8rem 2rem; background: #b22222; color: #fff; font-weight: 700; border-radius: 5px; margin: 0.5rem; transition: 0.3s; }
+    header a:hover { background: #a34a24; }
+
+    /* Sections */
+    section { padding: 5rem 0; }
+    h2 { font-family: 'Montserrat', sans-serif; font-size: 2rem; color: #b22222; margin-bottom: 2rem; text-align: center; }
+
+    .container { width: 90%; max-width: 1200px; margin: auto; }
+
+    /* About */
+    #about p { max-width: 900px; margin: auto; text-align: center; font-size: 1.1rem; line-height: 1.8; }
+
+    /* Skills */
+    #skills .skills-grid { display: flex; flex-direction: column; gap: 1rem; max-width: 800px; margin: auto; }
+    .skill { background: #ffb6c1; color: #bc6e7b; padding: 0.8rem 1rem; border-radius: 8px; font-weight: 600; position: relative; overflow: hidden; }
+    .skill span.percent { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); font-weight: 700; }
+    .skill-bar { background: #ffc0cb; height: 8px; border-radius: 5px; margin-top: 5px; overflow: hidden; }
+    .skill-fill { height: 100%; background: #bc4e17; width: 0; border-radius: 5px; transition: width 2s ease-in-out; }
+
+    /* Projects */
+    #projects .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .project { background: #fff0f5; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+    .project:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+    .project h3 { color: #b22222; margin-bottom: 0.5rem; }
+    .project i { color: #b22222; margin-right: 8px; }
+    .project a { display: inline-block; margin-top: 0.5rem; color: #ff69b4; font-weight: 600; transition: color 0.3s; }
+    .project a:hover { color: #d3388b; }
+
+    /* Career */
+    #career { text-align: center; max-width: 900px; margin: auto; }
+    #career a { display: inline-block; margin: 0.5rem; padding: 1rem 2rem; background: #b22222; color: #fff; font-weight: 600; border-radius: 8px; transition: background 0.3s; }
+    #career a:hover { background: #800000; }
+    #career p { font-size: 1.1rem; margin-bottom: 1rem; }
+
+    /* Contact */
+    #contact form { max-width: 600px; margin: auto; display: flex; flex-direction: column; gap: 1rem; }
+    #contact input, #contact textarea { padding: 1rem; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem; }
+    #contact button { padding: 1rem; border: none; background: #b22222; color: white; font-weight: 700; border-radius: 8px; cursor: pointer; transition: background 0.3s; }
+    #contact button:hover { background: #800000; }
+    #contact .alt-contact { text-align: center; margin-top: 1rem; }
+    #contact .alt-contact a { margin: 0 0.5rem; color: #b22222; font-weight: 600; }
+
+    /* Footer */
+    footer { text-align: center; padding: 2rem 0; background: #ffb6c1; color: #b22222; }
+
+    /* Responsive */
+    @media(max-width:768px){ nav { flex-direction: column; } nav a { margin: 0.5rem 0; } }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#career">Career</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Singathwa Ngqula</h1>
+    <span class="tagline">"Turning data into insights, and technology into solutions"</span>
+    <p>Passionate IT graduate building skills in Cyber Security, IT Support, Artificial Intelligence, and Data Analysis.</p>
+    <a href="#projects">Explore Projects</a>
+    <a href="#career">Career Materials</a>
+  </header>
+
+  <div class="container">
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Singathwa is a technically skilled IT professional with experience in web development, databases, cloud solutions, and data analysis. 
+        I have three years of experience as an Office Administrator, IT Intern Admin, and Data Capturer. I am passionate about emerging technologies, AI, and data analytics, 
+        focusing on automating workflows, improving efficiency, and delivering actionable insights. My strong communication, organizational, and interpersonal skills allow 
+        me to collaborate effectively and provide innovative solutions.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Technical Skills & Competencies</h2>
+      <div class="skills-grid">
+        <div class="skill">Python <span class="percent">65%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+        </div>
+        <div class="skill">C++ <span class="percent">75%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+        </div>
+        <div class="skill">JavaScript <span class="percent">70%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+        </div>
+        <div class="skill">HTML/CSS <span class="percent">75%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+        </div>
+        <div class="skill">SQL & Databases <span class="percent">80%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+        </div>
+        <div class="skill">AI & ML <span class="percent">70%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+        </div>
+        <div class="skill">GitHub <span class="percent">75%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+        </div>
+        <div class="skill">Azure <span class="percent">65%</span>
+          <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges -->
+<section id="badges" style="background: #ffe4e1; padding: 5rem 0;">
+  <h2 style="text-align:center; color:#ad2393; font-family:'Montserrat', sans-serif; margin-bottom:2rem;">Achievements & Badges</h2>
+  <div class="badges-container" style="display:flex; gap:2rem; overflow-x:auto; padding:1rem;">
+    
+    <div class="badge" style="flex:0 0 auto; background:#fff0f5; border-radius:80%; width:350px; height:370px; display:flex; align-items:center; justify-content:center; box-shadow:2 4px 10px rgba(0,0,0,0.1); text-align:center; font-weight:600; color:#b22222;">
+      <img src="https://media.licdn.com/dms/image/v2/D5622AQFgwc53HfCb9w/feedshare-shrink_480/B56ZisqkKSHQAc-/0/1755243497455?e=1760572800&v=beta&t=bhg3I868017iQ37p0LDUh9wp3VxeQd0py34x0wWknZc" alt="Badge 1" style="width:60%; height:60%;">
+    </div>
+
+    <div class="badge" style="flex:0 0 auto; background:#fff0f5; border-radius:80%; width:350px; height:370px; display:flex; align-items:center; justify-content:center; box-shadow:2 4px 10px rgba(0,0,0,0.1); text-align:center; font-weight:600; color:#b22222;">
+      <img src="https://images.credly.com/size/340x340/images/0680be6a-7c03-4c38-912c-7f1c2429364b/Coursera_20Chatbot_20Bldg_20Essen_20with_20watsonx_20Assist_20V2.png" alt="Badge 2" style="width:60%; height:60%;">
+    </div>
+     <div class="badge" style="flex:0 0 auto; background:#fff0f5; border-radius:80%; width:350px; height:370px; display:flex; align-items:center; justify-content:center; box-shadow:2 4px 10px rgba(0,0,0,0.1); text-align:center; font-weight:600; color:#b22222;">
+      <img src="https://media.licdn.com/dms/image/v2/D5622AQGRyp1Lp-Pw1g/feedshare-shrink_1280/B56Zkt4irOKEAs-/0/1757411421775?e=1760572800&v=beta&t=zwKjNcSCD_Zj1iVnnnRcMeMRyNEwmmFMkBYIHY75dH8" alt="Badge 2" style="width:60%; height:60%;">
+    </div>
+  </div>
+</section>
+
+<!-- Certificates -->
+<section id="certificates">
+  <h2>Certifications</h2>
+  <div class="projects-grid">
+    <div class="project">
+      <h3><i class="fas fa-certificate"></i>Artificial Intelligence on Microsoft Azure</h3>
+      <p>Completed the 'Artificial Intelligence on Microsoft Azure' certification, gaining hands-on experience in building AI solutions on the cloud.</p>
+      <a href="https://coursera.org/share/ac33f5fae79aeed3db7464e589520031" target="_blank">View Certificate</a>
+    </div>
+    <div class="project">
+      <h3><i class="fas fa-certificate"></i>Trustworthy AI: Managing Bias, Ethics, and Accountability</h3>
+      <p>Completed 'Trustworthy AI: Managing Bias, Ethics, and Accountability,' learning to develop responsible and ethical AI solutions.</p>
+      <a href="https://coursera.org/share/5a8ddd8902a6fcac5a3cd58fdc00c3e2" target="_blank">View Certificate</a>
+    </div>
+    <div class="project">
+      <h3><i class="fas fa-certificate"></i>Financial Planning for Young Adults</h3>
+      <p>Completed 'Financial Planning for Young Adults,' gaining practical skills in budgeting, saving, and managing personal finances effectively.</p>
+      <a href="https://coursera.org/share/74be5aeed6742367e4cc683d0df0fa1b" target="_blank">View Certificate</a>
+    </div>
+    <div class="project">
+      <h3><i class="fas fa-certificate"></i>Generative AI with Large Language Models</h3>
+      <p>Completed 'Generative AI with Large Language Models,' gaining practical skills in building and deploying LLM-powered applications..</p>
+      <a href="https://coursera.org/share/4212022027425e430096c8ddc9fcad53" target="_blank">View Certificate</a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="project">
+          <h3><i class="fas fa-robot"></i>AI Chatbot</h3>
+          <p>AI-powered chatbot for websites and apps to simulate human-like conversations and automate tasks.</p>
+          <a href="https://creator.voiceflow.com/prototype/688085322dff7e8981abf143" target="_blank">GitHub Repo</a>
+        </div>
+        <div class="project">
+          <h3><i class="fas fa-balance-scale"></i>Bias Audit Report</h3>
+          <p>Evaluates AI models for fairness, identifies bias, and provides actionable recommendations.</p>
+          <a href="https://colab.research.google.com/drive/1djf_4VohnSw0qD3d5xZ9PqA_3QgY73Oa?usp=sharing" target="_blank">GitHub Repo</a>
+        </div>
+        <div class="project">
+          <h3><i class="fas fa-file-alt"></i>AI Resume Builder</h3>
+          <p>AI tool that generates optimized resumes highlighting key skills for job applications.</p>
+          <a href="https://aicreativeresume.lovable.app/" target="_blank">GitHub Repo</a>
+        </div>
+        <div class="project">
+          <h3><i class="fas fa-chart-line"></i>Interactive Dashboard</h3>
+          <p>Visual interface showing key metrics with charts and interactive elements using Python & Streamlit.</p>
+          <a href="https://b27twzkhwqor.trickle.host/" target="_blank">GitHub Repo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career -->
+    <section id="career">
+      <h2>Career Materials</h2>
+      <p>Access my professional documents and profiles for AI/ML roles:</p>
+      <a href="Resume/2025 Curriculum vitae of Singathwa Ngqula.pdf" target="_blank" download>Download Resume (PDF)</a>
+      <a href="https://www.linkedin.com/in/singathwa-ngqula-452571214" target="_blank">LinkedIn Profile</a>
+      <a href="https://github.com/singathwangqula" target="_blank">GitHub Portfolio</a>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="alt-contact">
+        <p>Or contact me via:</p>
+        <a href="mailto:singathwa@example.com">Email</a>
+        <a href="tel:+27123456789">Phone</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Singathwa Ngqula. All rights reserved.
+  </footer>
+
+  <script>
+    // Animate skill bars on scroll
+    const skills = document.querySelectorAll('.skill-fill');
+    const options = { threshold: 0.5 };
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          const width = entry.target.getAttribute('data-width');
+          entry.target.style.width = width;
+        }
+      });
+    }, options);
+    skills.forEach(skill => observer.observe(skill));
+  </script>
+
+</body>
+</html>
